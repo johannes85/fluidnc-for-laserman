@@ -2,16 +2,9 @@
 
 This repository provides a prebuilt FluidNC firmware image, a machine profile, and build instructions for the Flying Bear LaserMan with the MKS LTS V1.1 mainboard and TS35-R V2.0 touchscreen. It adds basic touchscreen controls and lets you control the exhaust fan from the touchscreen or through G-code.
 
-
 ## Touchscreen limitations
 
 The touchscreen implementation covers a subset of the original firmware's features. Starting or running a job from an SD card through the touchscreen is currently unsupported.
-
-## Requirements for building from source
-
-- Git and [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html). The PlatformIO extension for VS Code also provides a PlatformIO terminal.
-- Internet access for the first build. PlatformIO downloads the ESP32 toolchain and the dependencies listed in `platformio_override.ini`.
-- FluidNC `v4.1.1` at commit `fdc17a2c9c0367b07345c16da3937ff0739d4702`, others may work too.
 
 ## Install the prebuilt firmware
 
@@ -22,6 +15,12 @@ The touchscreen implementation covers a subset of the original firmware's featur
 5. Follow [Activate the machine profile](#activate-the-machine-profile), then [Enable the WebUI](#enable-the-webui) for browser control.
 
 The merged image contains the bootloader, partition table, OTA boot data, and FluidNC application. It ships without the machine profile and WebUI files, which are installed in the controller's local filesystem. If you already use FluidNC on this controller, back up your configuration and local files before flashing. The merged image can also overwrite saved settings such as Wi-Fi credentials.
+
+## Requirements for building from source
+
+- Git and [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html). The PlatformIO extension for VS Code also provides a PlatformIO terminal.
+- Internet access for the first build. PlatformIO downloads the ESP32 toolchain and the dependencies listed in `platformio_override.ini`.
+- FluidNC `v4.1.1` at commit `fdc17a2c9c0367b07345c16da3937ff0739d4702`, others may work too.
 
 ## Prepare the FluidNC checkout
 
