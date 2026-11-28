@@ -28,7 +28,7 @@ spi:
 
 sdcard:
   cs_pin: gpio.15
-  frequency_hz: 1000000
+  frequency_hz: 4000000
 
 axes:
   shared_stepper_disable_pin: i2so.0
