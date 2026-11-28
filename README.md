@@ -6,6 +6,8 @@ This repository contains the configuration file to flash the Flying Bear LaserMa
 
 The touchscreen implementation covers a subset of the original firmware's features. Starting or running a job from an SD card through the touchscreen is currently unsupported.
 
+Use the mainboard microSD slot for SD access in the FluidNC WebUI. After activating the supplied profile and restarting, select SD in the WebUI file manager or run `$SD/List` in the FluidNC console to check whether the card mounts.
+
 ## Requirements
 
 - Git and [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html). The PlatformIO extension for VS Code also provides a PlatformIO terminal.

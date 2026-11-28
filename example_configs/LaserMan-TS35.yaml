@@ -20,6 +20,16 @@ i2so:
   ws_pin: gpio.17
   data_pin: gpio.21
 
+# The mainboard microSD slot uses a separate SPI bus from the TS35.
+spi:
+  sck_pin: gpio.14
+  miso_pin: gpio.12
+  mosi_pin: gpio.13
+
+sdcard:
+  cs_pin: gpio.15
+  frequency_hz: 1000000
+
 axes:
   shared_stepper_disable_pin: i2so.0
   x:
