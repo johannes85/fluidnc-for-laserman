@@ -10,7 +10,7 @@ The touchscreen implementation covers a subset of the original firmware's featur
 
 - Git and [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html). The PlatformIO extension for VS Code also provides a PlatformIO terminal.
 - Internet access for the first build. PlatformIO downloads the ESP32 toolchain and the dependencies listed in `platformio_override.ini`.
-- FluidNC `v4.1.1` at commit `fdc17a2c9c0367b07345c16da3937ff0739d4702`.
+- FluidNC `v4.1.1` at commit `fdc17a2c9c0367b07345c16da3937ff0739d4702`, others may work too.
 
 ## Prepare the FluidNC checkout
 
